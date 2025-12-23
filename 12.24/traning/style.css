@@ -1,0 +1,411 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  border-bottom: 1px solid lightgray;
+}
+
+nav {
+  padding: 20px;
+  width: 100vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-item1 {
+  display: flex;
+  align-items: center;
+}
+
+.header-item1 img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.header-item2 {
+  width: 13%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-item2 a {
+  color: gray;
+}
+
+.header-item3 a {
+  color: black;
+}
+
+.header-item3 button {
+  margin-left: 20px;
+  width: 140px;
+  height: 35px;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-inner1 {
+  display: flex;
+  background-color: rgb(236, 244, 255);
+}
+
+.main-inner1 section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 50%;
+  height: 600px;
+  margin-left: 20px;
+}
+
+.title {
+  padding: 10px;
+  width: 200px;
+  height: 30px;
+  color: blue;
+  background-color: rgb(210, 230, 255);
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-title {
+  margin: 20px 0px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-title span {
+  font-weight: bold;
+  font-size: 60px;
+}
+
+.main-title :nth-child(2) {
+  color: blue;
+}
+
+.main-info {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+}
+
+.main-info span {
+  margin: 2px 0px;
+  font-weight: 5px;
+  font-size: 20px;
+}
+
+.main-btn {
+  height: auto;
+  display: flex;
+  margin-bottom: 50px;
+}
+
+.main-btn :nth-child(1) {
+  border: none;
+  width: 200px;
+  height: 50px;
+  border-radius: 10px;
+  background-color: black;
+  color: white;
+  font-size: large;
+  margin-right: 15px;
+}
+
+.main-btn :nth-child(2) {
+  border: 1px solid lightgray;
+  background-color: white;
+  border-radius: 10px;
+  height: 50px;
+  width: 130px;
+  font-size: large;
+}
+
+.main-rank {
+  display: flex;
+}
+
+.rank-item1 {
+  width: auto;
+  margin-right: 10px;
+  padding-right: 30px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid lightgray;
+}
+
+.rank-item1 :nth-child(1) {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.rank-item1 :nth-child(2) {
+  font-size: small;
+}
+
+.rank-item2 {
+  margin: 0px 10px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid lightgray;
+}
+
+.rank-item2 :nth-child(1) {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.rank-item2 :nth-child(2) {
+  font-size: small;
+}
+
+.rank-item3 {
+  margin: 0px 10px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rank-item3 :nth-child(1) {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.rank-item3 :nth-child(2) {
+  font-size: small;
+}
+
+.main-item2 {
+  display: flex;
+  width: 50%;
+}
+
+.main-item2 img {
+  width: 800px;
+  height: 450px;
+  border-radius: 15px;
+}
+
+.main-inner2 {
+  margin: 100px 0px;
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.inner2-item1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.inner2-item1 h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.inner2-item1 span {
+  font-size: 20px;
+}
+
+.inner2-item2 {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  height: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.options {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+  border: 2px solid lightgray;
+  border-radius: 15px;
+  margin: 15px;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  background-color: rgb(206, 231, 255);
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.options :nth-child(2) {
+  margin-bottom: 20px;
+}
+
+.options :nth-child(3) {
+  color: gray;
+}
+
+.main-inner3 {
+  background-color: rgb(245, 245, 245);
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 0px;
+}
+
+.inner3-item1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 70px;
+}
+
+.inner3-item2 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inner3-item1 h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.inner3-item1 span {
+  font-size: 20px;
+}
+
+.info-icon {
+  height: 60px;
+  width: 60px;
+  background-color: blue;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.item2-info {
+  width: 20%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+.item2-info h3 {
+  margin-bottom: 10px;
+}
+
+.main-inner4 {
+  background-color: blue;
+  padding: 60px 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-inner4 h1 {
+  color: white;
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.main-inner4 :nth-child(2) {
+  color: white;
+  font-size: 20px;
+}
+
+.main-inner4 button {
+  height: 50px;
+}
+.main-inner4>div{
+  margin: 30px 0px;
+}
+.main-inner4>div :nth-child(1) {
+  border: none;
+  background-color: white;
+  font-size: 18px;
+  border-radius: 10px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+.main-inner4>div :nth-child(2) {
+  border: none;
+  background-color: blue;
+  border: 1px solid white;
+  font-size: 18px;
+  border-radius: 10px;
+  width: 150px;
+  margin-right: 10px;
+}
+
+.main-inner4 :nth-child(4) {
+  color: white;
+}
+
+footer {
+  width: 100%;
+  background-color: rgb(0, 6, 34);
+  padding-bottom: 50px;
+}
+
+.footer-container {
+  padding-bottom: 30px;
+  padding-top: 50px;
+  display: flex;
+  width: 100%;
+  border: 1px solid rgb(0, 20, 43);
+}
+
+.footer-container li {
+  list-style: none;
+  color: white;
+  font-weight: lighter;
+  margin-bottom: 10px;
+}
+
+.footer-container ul {
+  margin-bottom: 20px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.footer-container div {
+  width: 25%;
+  margin: 0px 20px;
+}
